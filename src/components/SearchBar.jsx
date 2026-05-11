@@ -5,12 +5,14 @@ function SearchBar() {
         <form>
             <div>
                 <input 
+                name="search"
+                className="form-control"
                 type="search"
-                placeholder="Inserisci il nome del prodotto"/>
+                placeholder="Inserisci il nome del prodotto"
+                />
                 <select
                 name="categoria">
                 <option value="">Seleziona una categoria</option></select>
-                <button className="btn btn-secondary" type="submit">Carca Prodotto</button>
             </div>
         </form>
     </>;
