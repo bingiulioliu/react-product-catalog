@@ -4,6 +4,7 @@ import SearchBar from "./components/SearchBar";
 
 function App() {
   return <>
+    <h1> Product Catalog</h1>
     <SearchBar />
     <ProductList />
   </>;
